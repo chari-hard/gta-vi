@@ -1,16 +1,21 @@
 package com.dt2.gtavi.entities;
 
 import jakarta.persistence.*;
+import jakarta.validation.constraints.NotBlank;
 
 @Entity
 public class Arma {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
+    @NotBlank
     private String nome;
+    @NotBlank
     private String fabricante;
+    @NotBlank
     private String categoria;
     @Column(columnDefinition = "TEXT")
+    @NotBlank
     private String imagem;
     private String descricao;
 
